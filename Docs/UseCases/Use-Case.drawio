@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="jRfgylTHbUTp3tubnNsv">
-    <mxGraphModel dx="493" dy="1483" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1801" dy="2106" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -163,7 +163,7 @@
         <mxCell id="gAHfOTi7IVgH48IOb5NR-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Geo Data Exporter&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="170" x="405" y="-110" as="geometry" />
         </mxCell>
-        <mxCell id="gAHfOTi7IVgH48IOb5NR-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&amp;nbsp;Сценарии использования.&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="gAHfOTi7IVgH48IOb5NR-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;b style=&quot;font-size: 18px; text-align: center;&quot;&gt;package. &lt;/b&gt;&lt;span style=&quot;font-size: 18px; text-align: center;&quot;&gt;Диаграмма&amp;nbsp; &amp;nbsp;использования Geo Data Exporter&lt;/span&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="295" x="35" y="-200" as="geometry" />
         </mxCell>
       </root>
