@@ -1,17 +1,17 @@
 <mxfile host="app.diagrams.net">
   <diagram name="use case   Geo Data Exporter" id="0">
-    <mxGraphModel dx="1911" dy="994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="790" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="870" dy="452" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="790" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="2" parent="1" style="rounded=0;html=0;whiteSpace=nowrap;fillColor=#ffffff;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="" vertex="1">
-          <mxGeometry height="770" width="1080" x="10" y="10" as="geometry" />
+          <mxGeometry height="1210" width="1080" x="10" y="10" as="geometry" />
         </mxCell>
         <mxCell id="3" parent="1" style="rounded=0;html=0;whiteSpace=nowrap;fillColor=#fff0bf;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" value="use case   Geo Data Exporter" vertex="1">
           <mxGeometry height="32" width="300" x="10" y="10" as="geometry" />
         </mxCell>
         <mxCell id="4" parent="1" style="rounded=0;html=0;whiteSpace=nowrap;fillColor=#ffffff;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="" vertex="1">
-          <mxGeometry height="693" width="717" x="182" y="62" as="geometry" />
+          <mxGeometry height="1078" width="717" x="182" y="62" as="geometry" />
         </mxCell>
         <mxCell id="5" parent="1" style="text;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;fontColor=#202933;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" value="Geo Data Exporter" vertex="1">
           <mxGeometry height="22" width="250" x="415" y="75" as="geometry" />
@@ -233,6 +233,36 @@
         </mxCell>
         <mxCell id="-v8P4f3IULBYzJN3pyQA-63" parent="1" style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;" value="Например:&amp;nbsp;&lt;br&gt;Sentinel Hub&lt;div&gt;Copernicus DEM&lt;/div&gt;&lt;div&gt;Open Street Map&lt;/div&gt;" vertex="1">
           <mxGeometry height="102" width="114" x="944" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-61" edge="1" parent="1" source="ehM5waWHssABUkBx1D1U-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;elbow=vertical;" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-60" parent="1" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#efdeef;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=2;align=center;verticalAlign=middle;spacing=0;" value="Управлять проектом" vertex="1">
+          <mxGeometry height="68" width="228" x="226" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-68" edge="1" parent="1" source="ehM5waWHssABUkBx1D1U-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="ehM5waWHssABUkBx1D1U-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-62" parent="1" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#efdeef;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="Закрыть проект" vertex="1">
+          <mxGeometry height="68" width="228" x="606" y="925" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-67" edge="1" parent="1" source="ehM5waWHssABUkBx1D1U-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="ehM5waWHssABUkBx1D1U-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-63" parent="1" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#efdeef;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="Открыть проект" vertex="1">
+          <mxGeometry height="68" width="228" x="606" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-69" edge="1" parent="1" source="ehM5waWHssABUkBx1D1U-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="ehM5waWHssABUkBx1D1U-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-64" parent="1" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#efdeef;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="Сохранить проект" vertex="1">
+          <mxGeometry height="68" width="228" x="606" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-66" edge="1" parent="1" source="ehM5waWHssABUkBx1D1U-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="ehM5waWHssABUkBx1D1U-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ehM5waWHssABUkBx1D1U-65" parent="1" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#efdeef;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" value="Создать проект" vertex="1">
+          <mxGeometry height="68" width="228" x="606" y="740" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
