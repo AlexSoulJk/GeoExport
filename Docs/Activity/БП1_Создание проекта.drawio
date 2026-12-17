@@ -1,0 +1,165 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="lWs2kjArJXpaTvOPtvJs">
+    <mxGraphModel dx="858" dy="1716" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aouAFMtzi5G5meF7FI12-65" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];rounded=1;arcSize=10;dashed=1;fillColor=none;gradientColor=none;dashPattern=8 3 1 3;strokeWidth=2;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="510" width="660" x="70" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-4" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-74">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Нажать создать проект" vertex="1">
+          <mxGeometry height="60" width="120" x="100" y="-75" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-3" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-2" parent="1" style="ellipse;fillColor=strokeColor;html=1;rotation=9;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="145" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-9" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.003;entryY=0.62;entryDx=0;entryDy=0;" target="aouAFMtzi5G5meF7FI12-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="237.2" />
+            </Array>
+            <mxPoint x="340" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Показать форму для создания проекта" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-10" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aouAFMtzi5G5meF7FI12-11">
+          <mxGeometry relative="1" x="-0.04" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="280" />
+              <mxPoint x="330" y="280" />
+            </Array>
+            <mxPoint x="320" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Заполнить форму" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-12" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Проверить корректность заполнения" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-14" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aouAFMtzi5G5meF7FI12-43">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-77" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-13" parent="1" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="305" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[else]" vertex="1">
+          <mxGeometry height="20" width="40" x="400" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-63" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="aouAFMtzi5G5meF7FI12-74">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="440" />
+              <mxPoint x="530" y="65" />
+            </Array>
+            <mxPoint x="440" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Показать сообщение об ошибке" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-49" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-48" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-83">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="619" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-48" parent="1" style="html=1;shape=mxgraph.infographic.ribbonSimple;notch1=20;notch2=0;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fillColor=#FFFFFF;flipH=0;spacingRight=0;spacingLeft=14;whiteSpace=wrap;" value="Отмена пользователя" vertex="1">
+          <mxGeometry height="40" width="170" x="534" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-53" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-54">
+          <mxGeometry relative="1" x="-0.8966" as="geometry">
+            <mxPoint x="619" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Закрыть форму" vertex="1">
+          <mxGeometry height="60" width="120" x="559" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-54" parent="1" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="604" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Корректно]" vertex="1">
+          <mxGeometry height="30" width="75" x="340" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-71" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Создать директорию проекта" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-72" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Инициализировать БД проекта" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-73" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="aouAFMtzi5G5meF7FI12-83">
+          <mxGeometry relative="1" x="-0.297" as="geometry">
+            <Array as="points">
+              <mxPoint x="474.5" y="790" />
+              <mxPoint x="474.5" y="590" />
+            </Array>
+            <mxPoint x="590" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Зарегистрировать проект в БД приложения" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-76" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-74" parent="1" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="315" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-80" edge="1" parent="1" style="edgeStyle=isometricEdgeStyle;endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="100" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="525" as="sourcePoint" />
+            <mxPoint x="320" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-82" edge="1" parent="1" style="edgeStyle=isometricEdgeStyle;endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="100" relative="1" width="50" as="geometry">
+            <mxPoint x="604" y="525" as="sourcePoint" />
+            <mxPoint x="614" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-84" edge="1" parent="1" source="aouAFMtzi5G5meF7FI12-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aouAFMtzi5G5meF7FI12-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-83" parent="1" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="594" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-85" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="Geo Exporter" vertex="1">
+          <mxGeometry height="1050" width="500" x="260" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-86" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="Пользователь" vertex="1">
+          <mxGeometry height="1050" width="240" x="20" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="aouAFMtzi5G5meF7FI12-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Создание проекта&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="740" x="20" y="-230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
