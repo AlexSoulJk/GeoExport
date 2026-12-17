@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geo Data Exporter — макет интерфейса</title>
+<style>
+*{box-sizing:border-box}body{background:#dedede;color:#202020;font:15px Arial,sans-serif;margin:0}main{max-width:1020px;margin:4vh auto;background:#f3f3f3;border:1px solid #777}header{background:#485c70;color:white;padding:10px 13px;font-weight:bold}header span{float:right;font-weight:normal;font-size:13px}nav,#bar,.controls,footer{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:9px}#bar{border-bottom:1px solid #bbb}button,input,select{color:inherit;font:inherit;border:1px solid #939393;background:white;padding:6px 10px;border-radius:2px}button{background:#eee;cursor:pointer}button:hover:enabled,button:focus-visible{background:#dfeaf6;border-color:#265889}button:disabled{color:#8b8b8b;cursor:default}nav{padding:15px 12px 0;gap:3px}nav button{border-radius:3px 3px 0 0;background:#ddd;border-bottom:0;padding:8px 16px}nav [aria-pressed=true]{background:white;position:relative;top:1px;border-top:3px solid #4c6e91;font-weight:bold}section{margin:0 12px 12px;padding:15px;border:1px solid #999;background:white;min-height:418px}.controls{padding:0;margin:0 0 14px}h2,h3{font-size:16px;margin:0 0 12px}p{line-height:1.45;margin:10px 0}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;border:1px solid #bbb;padding:9px 8px;overflow-wrap:anywhere}th{background:#eee;font-weight:normal}tbody tr.selected{background:#e0ebf6}article{display:grid;grid-template-columns:42% 1fr;gap:16px}figure{margin:0;border:1px solid #aaa}figcaption{padding:7px;background:#f0f0f0;font-size:13px}svg{width:100%;display:block}footer{border-top:1px solid #bbb;font-size:13px;justify-content:space-between}dialog{width:435px;max-width:94vw;padding:0;border:1px solid #555;background:#f6f6f6;color:inherit}dialog::backdrop{background:#0003}form{padding:15px}label{display:block;margin:10px 0}input:not([type=checkbox]),select{display:block;width:100%;margin-top:5px}form .controls{justify-content:flex-end;margin:18px 0 0}button[type=submit]{border:1px solid #325d88;background:#e5eff9}small{display:block;color:#565656;line-height:1.5}#err{color:#a31e17}#err:empty{display:none}#bar b{margin-left:auto;overflow-wrap:anywhere}a{color:#164d7a}#layer{padding-top:12px}.wide{overflow:auto}
+@media(max-width:720px){main{margin:0}article{grid-template-columns:1fr}nav button{font-size:14px;padding:8px}section{margin:0 5px;padding:9px}#bar b{width:100%}nav{padding-left:6px}header span{font-size:12px}td,th{padding:7px 4px}button{padding:8px}input,select{font-size:16px}}
+</style>
+<main>
+<header>Geo Data Exporter <span>Учебный макет</span></header>
+<div id="bar"><button onclick="createProject()">Создать…</button><button onclick="openProject()">Открыть…</button><button id="save" onclick="saveProject()">Сохранить</button><button id="closeP" onclick="closeProject()">Закрыть проект</button><b id="name"></b></div>
+<nav><button onclick="tab(0)">Зоны</button><button onclick="tab(1)">Выгрузка</button><button onclick="tab(2)">Поставщики</button></nav>
+<section id="body"></section>
+<footer><span role="status" id="status"></span><span>Демонстрационные данные · без сети</span></footer>
+</main>
+<dialog id="modal"><header id="title"></header><form id="form"><div id="fields"></div><p id="err" role="alert"></p><div class="controls" id="actions"></div></form></dialog>
+<script>
+const $=id=>document.getElementById(id),modal=$('modal'),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const types=['Спутниковый снимок','Карта высот','Географические объекты'],sources=[['Sentinel Hub','Landsat'],['Copernicus DEM','SRTM'],['OpenStreetMap','Региональный каталог']],secured=['Sentinel Hub','Региональный каталог'];
+const options=(a,n=0)=>a.map((v,i)=>'<option '+(i===n?'selected':'')+'>'+esc(v)+'</option>').join('');
+const blank=(name,path)=>({name,path,zones:[],result:false,layers:[]});
+let db=[{...blank('Речной район','Проекты/Речной район'),zones:['Западный участок','Восточный участок']}],access=[],id=0,p=null,dirty=false,page=0,kind=0,source=sources[0][0];
+function table(cols,rows){return '<div class="wide"><table><thead><tr>'+cols.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function map(preview=false){
+ let n=p.zones.length,w=330/(n||1),polys=p.zones.map((z,i)=>'<rect x="'+(65+i*w)+'" y="66" width="'+w+'" height="157" fill="#cdddeb" stroke="#466789"/><text x="'+(65+(i+.5)*w)+'" y="149" text-anchor="middle">'+(i+1)+'</text>').join('');
+ return '<figure><figcaption>Схема территории · условные границы</figcaption><svg viewBox="0 0 460 280" role="img" aria-label="Схематическое изображение зон"><defs><pattern id="grid'+preview+'" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" fill="none" stroke="#ddd"/></pattern></defs><rect width="460" height="280" fill="url(#grid'+preview+')"/><path d="M0 51 Q100 15 211 54T460 20" stroke="#92c5e1" fill="none" stroke-width="9"/>'+polys+((preview||p.result)?'<rect x="63" y="64" width="334" height="161" stroke="#217449" fill="none" stroke-width="4"/><text x="65" y="248" fill="#217449">Result</text>':'')+'</svg></figure>'
+}
+function draw(msg){
+ $('name').textContent=p?p.name+(dirty?' *':''):'Нет проекта';$('save').disabled=$('closeP').disabled=!p;
+ document.querySelectorAll('nav button').forEach((b,i)=>{b.disabled=!p;b.setAttribute('aria-pressed',page===i&&!!p)});
+ $('status').textContent=msg||(dirty?'Есть несохранённые изменения':p?'Проект открыт':'Выберите проект');
+ let out=$('body');
+ if(!p){out.innerHTML='<h2>Проекты</h2><p>Создайте проект или откройте сохранённый.</p>'+table(['Проект','Каталог'],db.map(x=>[esc(x.name),esc(x.path)]));return}
+ if(page===0)out.innerHTML='<div class="controls"><button onclick="loadZones()">Загрузить зоны…</button><button onclick="renameZone()" '+(!p.zones.length?'disabled':'')+'>Переименовать…</button><button onclick="merge()" '+(!p.zones.length?'disabled':'')+'>Объединить…</button></div><article><div>'+table(['№','Зона','Тип'],p.zones.map((z,i)=>[i+1,esc(z),'Source']).concat(p.result?[['—','Итоговая зона','Result']]:[]))+'<p>'+(p.result?'Итоговая зона готова.':p.zones.length?'Для выгрузки сформируйте Result.':'Загрузите KML или GeoJSON.')+'</p></div>'+map()+'</article>';
+ if(page===1)out.innerHTML='<div class="controls"><button onclick="exportLayer()">Выгрузить слой…</button></div><p>'+(p.result?'Зона выгрузки — Result.':'Сначала объедините исходные зоны.')+'</p>'+table(['Слой','Поставщик','Зона','Просмотр'],p.layers.map((l,i)=>[types[l.kind],l.source,'Result','<button onclick="view('+i+')">Открыть</button>']))+'<div id="layer"></div>';
+ if(page===2)out.innerHTML='<h2>Параметры доступа</h2>'+table(['Поставщик','Данные','Доступ','Настройки'],sources.flatMap((a,k)=>a.map(v=>[v,types[k],!secured.includes(v)?'Открыт':access.includes(v)?'Настроен':'Нужен ключ','<button onclick="configure(this.dataset.s)" data-s="'+v+'">Настроить…</button>'])));
+}
+function tab(n){page=n;draw()}
+function dialog(title,html,ok,fn,extra=''){
+ modal.oncancel=null;
+ modal.close();$('title').textContent=title;$('fields').innerHTML=html;$('err').textContent='';
+ $('actions').innerHTML=extra+'<button type="submit">'+ok+'</button><button type="button" onclick="modal.close()">Отмена</button>';
+ $('form').onsubmit=e=>{e.preventDefault();fn()};modal.showModal()
+}
+function fail(t){$('err').textContent=t}
+function done(msg){modal.close();draw(msg)}
+function saveProject(){db[id]=structuredClone(p);dirty=false;draw('Проект сохранён')}
+function change(next){
+ if(!dirty)return next();
+ dialog('Несохранённые изменения','<p>Сохранить изменения проекта «'+esc(p.name)+'»?</p>','Сохранить',()=>{saveProject();next()},'<button id="discard" type="button">Без сохранения</button>');
+ $('discard').onclick=()=>{dirty=false;p=structuredClone(db[id]);next()}
+}
+function closeProject(){change(()=>{p=null;page=0;done('Проект закрыт')})}
+function activate(n){id=n;p=structuredClone(db[n]);dirty=false;page=0;done('Проект открыт')}
+function createProject(){change(()=>dialog('Создание проекта','<label>Имя проекта<input id="pn" required maxlength="48"></label><label>Каталог<input id="path" required value="Проекты/"></label><small>Каталог условный. Проекты хранятся до перезагрузки страницы.</small>','Создать',()=>{
+ let name=$('pn').value.trim(),path=$('path').value.trim();if(!name||!path||db.some(x=>x.name===name))return fail('Укажите уникальное имя проекта и каталог.');
+ db.push(blank(name,path.endsWith('/')?path+name:path));activate(db.length-1)
+}))}
+function openProject(){change(()=>dialog('Открытие проекта','<label>Проект<select id="projects">'+options(db.map(x=>x.name+' — '+x.path),id)+'</select></label><label><input type="checkbox" id="missing"> База недоступна (пример ошибки)</label>','Открыть',()=>{if($('missing').checked)return fail('Не удалось открыть БД проекта.');activate($('projects').selectedIndex)}))}
+function confirmReplace(fn){
+ if(!p.result)return fn();
+ dialog('Замена итоговой зоны','<p>Удалить прежнюю зону Result'+(p.layers.length?' и связанные артефакты ('+p.layers.length+'), включая файлы':'')+'?</p><p>При отмене данные сохранятся.</p>','Удалить и продолжить',fn)
+}
+function renameZone(){
+ dialog('Переименование зоны','<label>Зона<select id="zone">'+options(p.zones)+'</select></label><label>Новое имя<input id="newName" maxlength="42" required></label>','Применить',()=>{
+ let name=$('newName').value.trim();if(!name||p.zones.includes(name)||db[id].zones.includes(name))return fail('Укажите новое уникальное имя.');
+ p.zones[$('zone').selectedIndex]=name;dirty=true;done('Имя изменено. Сохраните проект.')
+ })
+}
+function loadZones(){
+ dialog('Загрузка зон','<label>Файл<select id="file">'+options(['Берег.geojson','Южный участок.kml','Разомкнутый контур.kml'])+'</select></label><small>Примеры файлов. Поддерживаются KML и GeoJSON.</small>','Загрузить',()=>{
+ let k=$('file').selectedIndex;if(k===2)return fail('Контур не замкнут. Выберите другой файл.');
+ let t=['Берег','Южный участок'][k];if(p.zones.includes(t)||db[id].zones.includes(t))return fail('Эта зона уже загружена.');
+ confirmReplace(()=>{p.zones.push(t);p.result=false;p.layers=[];persist('Зона добавлена. Сформируйте Result.')})
+ })
+}
+function persist(msg){
+ const old=db[id];db[id]=structuredClone(p);
+ if(dirty)db[id].zones=old.zones.concat(p.zones.slice(old.zones.length));
+ done(msg)
+}
+function merge(){
+ dialog('Объединение зон','<fieldset><legend>Сегменты границы</legend>'+p.zones.map((z,i)=>'<label><input type="checkbox" name="seg" checked> '+esc(z)+' — внешний край</label>').join('')+'</fieldset><label>Стратегия<select id="mode"><option>Общий внешний контур</option><option>Охватывающий прямоугольник</option></select></label>','Предпросмотр',()=>{
+ if(document.querySelector('[name=seg]:not(:checked)'))return fail('Контур не покрывает все зоны Source. Проверьте сегменты.');
+ dialog('Предпросмотр Result','<p>'+esc($('mode').value)+'</p>'+map(true),'Применить',()=>confirmReplace(()=>{p.result=true;p.layers=[];persist('Итоговая зона сохранена')}))
+ })
+}
+function configure(s,back=false){
+ let need=secured.includes(s);
+ dialog('Доступ к поставщику','<b>'+s+'</b>'+(need?'<label>Учебный ключ<input id="key" autocomplete="off" placeholder="demo"></label><small>Введите demo. Не используйте настоящие ключи.</small>':'<p>Ключ не требуется.</p>'),need?'Проверить и сохранить':'ОК',()=>{
+ if(need&&$('key').value!=='demo')return fail('Ключ отклонён. Повторите ввод.');
+ if(need&&!access.includes(s))access.push(s);done('Доступ разрешён');if(back)exportLayer()
+ })
+ if(back){$('actions').lastElementChild.onclick=exportLayer;modal.oncancel=e=>{e.preventDefault();exportLayer()}}
+}
+function exportLayer(){
+ if(!p.result)return dialog('Нет итоговой зоны','<p>Выгрузка доступна только для Result. Перейдите на вкладку «Зоны» и выполните объединение.</p>','К зонам',()=>{modal.close();tab(0)});
+ dialog('Выгрузка слоя','<p>Зона — Result</p><label>Тип данных<select id="kind">'+options(types,kind)+'</select></label><label>Поставщик<select id="src"></select></label><button type="button" onclick="configure(source,true)">Настроить доступ…</button><label><input type="checkbox" id="error"> Ошибка ответа (пример)</label>','Выгрузить',()=>{
+ if(secured.includes(source)&&!access.includes(source))return fail('Доступ отклонён. Настройте ключ или выберите другого поставщика.');
+ if($('error').checked)return fail('Ответ некорректен. Слой не записан.');
+ p.layers.push({kind,source});persist('Слой сохранён');view(p.layers.length-1)
+ });
+ function refresh(){ $('src').innerHTML=options(sources[kind],sources[kind].indexOf(source));source=$('src').value }
+ $('kind').onchange=()=>{kind=$('kind').selectedIndex;refresh()};$('src').onchange=()=>source=$('src').value;refresh()
+}
+function view(i){let l=p.layers[i];dialog('Сведения о слое',table(['Параметр','Значение'],[['Тип',types[l.kind]],['Поставщик',l.source],['Зона','Result'],l.kind===2?['Объекты','Река, лес, город']:['Файл','raster_'+(i+1)+'.tif']]),'ОК',()=>modal.close())}
+draw()
+</script></html>
