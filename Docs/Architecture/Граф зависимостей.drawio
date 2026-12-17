@@ -67,9 +67,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="21" parent="1" vertex="1" value="Стрелка направлена от таблицы&#10;с внешним ключом к таблице,&#10;на которую он ссылается. Между&#10;базами связь логическая." style="shape=note;size=15;rounded=0;html=0;whiteSpace=nowrap;fillColor=#fff9da;strokeColor=#202933;fontColor=#202933;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
-          <mxGeometry x="723" y="463" width="300" height="115" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
